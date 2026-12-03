@@ -10,7 +10,9 @@
 - A [fictional course about computing](https://mkiang.github.io/practical_computing/) I'm putting together
 - [The Department of Epidemiology and Population Health](https://med.stanford.edu/epidemiology-dept.html)
 
-**Research Projects**
+**Research Projects** (selected)
+- [Decomposing annual declines in drug mortality](https://github.com/mkiang/drug_declines) in _JAMA Health Forum_
+- [Decomposing the post-pandemic decline in traffic deaths](https://github.com/mkiang/traffic_deaths) in _JAMA Network Open_
 - [Quantifying unrecognized COVID-19 deaths](https://github.com/mkiang/unclassified_covid_deaths) in _Science Advances_
 - [Trends in vaccine exemption rates in the US](https://github.com/mkiang/vaccine_exemptions) in _JAMA_
 - [Impact of discontinuing COVID-19 vaccination during pregnancy in the US](https://github.com/mkiang/covid_vaccine_infants) in _JAMA Pediatrics_
