@@ -11,6 +11,7 @@
 - [The Department of Epidemiology and Population Health](https://med.stanford.edu/epidemiology-dept.html)
 
 **Research Projects** (selected)
+- [Using difference-in-differences to estimate the impact of "disfavored" words on delaying NIH continuations](https://github.com/mkiang/nih_disruptions) in _JAMA Health Forum_
 - [Decomposing annual declines in drug mortality](https://github.com/mkiang/drug_declines) in _JAMA Health Forum_
 - [Decomposing the post-pandemic decline in traffic deaths](https://github.com/mkiang/traffic_deaths) in _JAMA Network Open_
 - [Quantifying unrecognized COVID-19 deaths](https://github.com/mkiang/unclassified_covid_deaths) in _Science Advances_
