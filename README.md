@@ -11,6 +11,7 @@
 - [The Department of Epidemiology and Population Health](https://med.stanford.edu/epidemiology-dept.html)
 
 **Research Projects** (selected)
+- [Sales of kratom-related products in US convenience stores](https://github.com/mkiang/kratom_sales) in _JAMA_
 - [Difference-in-differences analysis on "disfavored" words and delayed NIH continuations](https://github.com/mkiang/nih_disruptions) in _JAMA Health Forum_
 - [Decomposing annual declines in drug mortality](https://github.com/mkiang/drug_declines) in _JAMA Health Forum_
 - [Decomposing the post-pandemic decline in traffic deaths](https://github.com/mkiang/traffic_deaths) in _JAMA Network Open_
